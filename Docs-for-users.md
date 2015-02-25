@@ -1,24 +1,33 @@
-Params you can pass
+## Persistent endpoint
 
--createdAt
+### Create a route
+
+Input the name of the route you want to create
+Click on the button
+
+
+
+### Params you can pass
+
+**-createdAt**
 
   Values: ASC(default), DESC
 
   Ex: http://mockr-hr.herokuapp.com/1/james/comments?createdAt=DESC
 
--updatedAt
+**-updatedAt**
 
   Values: ASC(default), DESC
   
   Ex: http://mockr-hr.herokuapp.com/1/james/comments?updatedAt=ASC
 
--start
+**-start**
 
   Values: Any integer
 
   Ex: http://mockr-hr.herokuapp.com/1/james/comments?start=20
 
--size
+**-size**
 
   Values: Any integer
 
