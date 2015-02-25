@@ -32,3 +32,7 @@ Click on the button
   Values: Any integer
 
   Ex: http://mockr-hr.herokuapp.com/1/james/comments?size=10
+
+**combination**
+
+  Ex: http://mockr-hr.herokuapp.com/1/ruben1/add?createdAt=ASC&start=10&size=20
