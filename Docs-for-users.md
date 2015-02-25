@@ -1,0 +1,21 @@
+Params you can pass
+
+-createdAt
+  Values: ASC(default), DESC
+
+  Ex: http://mockr-hr.herokuapp.com/1/james/comments?createdAt=DESC
+
+-updatedAt
+  Values: ASC(default), DESC
+  
+  Ex: http://mockr-hr.herokuapp.com/1/james/comments?updatedAt=ASC
+
+-start
+  Values: Any integer
+
+  Ex: http://mockr-hr.herokuapp.com/1/james/comments?start=20
+
+-size
+  Values: Any integer
+
+  Ex: http://mockr-hr.herokuapp.com/1/james/comments?size=10
