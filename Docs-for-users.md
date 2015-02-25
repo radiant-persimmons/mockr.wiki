@@ -13,16 +13,21 @@ Click on the button
   Get all the data: GET http://mockr-hr.herokuapp.com/1/james/comments
 
   Get specific object: GET http://mockr-hr.herokuapp.com/1/james/comments?id=1
+
     Insert the id of the object you want to get as a url parameter
 
-  Post new data: POST http://mockr-hr.herokuapp.com/1/james/comments, 
+  Post new data: POST http://mockr-hr.herokuapp.com/1/james/comments
+
     Pass the object you want to create in the request body 
 
   Edit data: PUT http://mockr-hr.herokuapp.com/1/james/comments?id=3
+
     Insert the id of the object you want to change as a url parameter 
+
     Pass the new data of the object in the request body
 
   DELETE data: DELETE http://mockr-hr.herokuapp.com/1/james/comments?id=5
+
     Insert the id of the object you want to delete as a url parameter
 
 ### Params you can pass
