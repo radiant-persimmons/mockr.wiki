@@ -12,6 +12,12 @@ Click on the button
 
 ### Params you can pass
 
+**-id**
+
+  Values: Any integer
+
+  Ex: http://mockr-hr.herokuapp.com/1/james/comments?id=2 
+
 **-createdAt**
 
   Values: ASC(default), DESC
