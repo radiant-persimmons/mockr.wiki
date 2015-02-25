@@ -1,3 +1,5 @@
+## Non-persistent endpoint
+
 ## Persistent endpoint
 
 ### Create a route
