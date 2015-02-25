@@ -6,7 +6,7 @@
 
 Input the name of the route you want to create
 
-Click on the button
+Click on the + button
 
 ### How to access the data
 
