@@ -35,4 +35,4 @@ Click on the button
 
 **combination**
 
-  Ex: http://mockr-hr.herokuapp.com/1/james/add?createdAt=ASC&start=10&size=20
+  Ex: http://mockr-hr.herokuapp.com/1/james/comments?createdAt=ASC&start=10&size=20
