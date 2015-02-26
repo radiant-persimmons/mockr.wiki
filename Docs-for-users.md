@@ -11,7 +11,9 @@ Click on the + button
 
 ### How to access the data 
 
-Do a HTTP request at http://mockr-hr.herokuapp.com/1/:username/:route with the verb you inserted the information at Mockr
+Do a HTTP request at http://mockr-hr.herokuapp.com/1/:username/:route with the verb where you inserted the information at Mockr.
+
+Ex: If you selected 'GET' and inserted at least the status code and data, you can do a GET request to your endpoint and have that data returned.
 
 ## Persistent endpoint
 
@@ -21,7 +23,7 @@ Input the name of the route you want to create
 
 Click on the + button
 
-### How to access the data
+### How to work with your endpoint
 
   -Get all the data: GET http://mockr-hr.herokuapp.com/1/:username/:route
 
