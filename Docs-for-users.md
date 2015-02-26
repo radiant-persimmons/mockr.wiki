@@ -15,7 +15,7 @@ Do a HTTP request at http://mockr-hr.herokuapp.com/1/:username/:route with the v
 
 Ex: If you selected 'GET' and inserted at least the status code and data, you can do a GET request to your endpoint and have that data returned. 
 
-  GET http://mockr-hr.herokuapp.com/1/james/comments 
+-GET http://mockr-hr.herokuapp.com/1/james/comments 
 
 ## Persistent endpoint
 
