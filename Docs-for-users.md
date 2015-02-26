@@ -1,5 +1,18 @@
 ## Non-persistent endpoint
 
+### Create a route
+
+Input the name of the route you want to create
+
+Click on the + button
+
+### Insert your data
+### Change your data
+
+### How to access the data 
+
+Do a HTTP request at http://mockr-hr.herokuapp.com/1/:username/:route with the verb you inserted the information at Mockr
+
 ## Persistent endpoint
 
 ### Create a route
