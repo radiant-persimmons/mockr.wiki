@@ -16,33 +16,34 @@ Click on the + button
   
     ### Params you can pass
 
-**-createdAt**
+    **-createdAt**
 
-  Values: ASC(default), DESC
+      Values: ASC(default), DESC
 
-  Ex: http://mockr-hr.herokuapp.com/1/james/comments?createdAt=DESC
+      Ex: http://mockr-hr.herokuapp.com/1/james/comments?createdAt=DESC
 
-**-updatedAt**
+    **-updatedAt**
 
-  Values: ASC(default), DESC
+      Values: ASC(default), DESC
   
-  Ex: http://mockr-hr.herokuapp.com/1/james/comments?updatedAt=ASC
+      Ex: http://mockr-hr.herokuapp.com/1/james/comments?updatedAt=ASC
 
-**-start**
+    **-start**
 
-  Values: Any integer
+      Values: Any integer
 
-  Ex: http://mockr-hr.herokuapp.com/1/james/comments?start=20
+      Ex: http://mockr-hr.herokuapp.com/1/james/comments?start=20
 
-**-size**
+    **-size**
 
-  Values: Any integer
+      Values: Any integer
 
-  Ex: http://mockr-hr.herokuapp.com/1/james/comments?size=10
+      Ex: http://mockr-hr.herokuapp.com/1/james/comments?size=10
 
-**combination**
+    **combination**
 
-  Ex: http://mockr-hr.herokuapp.com/1/james/comments?createdAt=ASC&start=10&size=20
+      Ex: http://mockr-hr.herokuapp.com/1/james/comments?createdAt=ASC&start=10&size=20
+
 
   -Get specific object: GET http://mockr-hr.herokuapp.com/1/:username/:route?id=:id
 
