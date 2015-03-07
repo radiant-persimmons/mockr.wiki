@@ -87,3 +87,12 @@ Click on the + button
     Insert the id of the object you want to delete as a url parameter
 
   Ex: http://mockr-hr.herokuapp.com/1/james/comments?id=3
+
+### How to add business logic
+
+The business logic you insert will be run when you do a POST request to the API endpoint you create in Mockr. You can access all the keys you passed in the request body. You can also access 'res' to end the response. You only can use pure Javascript.
+
+Ex: If you do a POST to http://mockr.co/1/james/comments and pass {username: 'James', msg: 'Hi'}, you will have access to 'username' and 'msg' inside the business logic.
+
+Ex Business Logic: '(function() {msg = msg.upperCase(); }()'
+Ex Business Logic: '(function() {res = 'end response with a 500'}()'
