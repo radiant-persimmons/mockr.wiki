@@ -95,4 +95,5 @@ The business logic you insert will be run when you do a POST request to the API 
 Ex: If you do a POST to http://mockr.co/1/james/comments and pass {username: 'James', msg: 'Hi'}, you will have access to 'username' and 'msg' inside the business logic.
 
 Ex Business Logic: '(function() {msg = msg.upperCase(); }()'
+
 Ex Business Logic: '(function() {res = 'end response with a 500'}()'
